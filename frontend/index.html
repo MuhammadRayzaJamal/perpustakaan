@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEVBOOK - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-book-reader"></i>
+                <span>KEVBOOK</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#books">Koleksi Buku</a></li>
+                <li><a href="#categories">Kategori</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="member.html">Member</a></li>
+                <li><a href="borrowing.html">Peminjaman</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Selamat Datang di KEVBOOK</h1>
+            <p class="hero-subtitle">Perpustakaan Digital Modern untuk Masa Depan Cerah</p>
+            <p class="hero-description">
+                Temukan ribuan koleksi buku berkualitas, dari fiksi hingga non-fiksi, 
+                dari lokal hingga internasional. Membaca adalah jendela dunia!
+            </p>
+            <div class="hero-buttons">
+                <a href="#books" class="btn btn-primary">Jelajahi Koleksi</a>
+                <a href="member.html" class="btn btn-secondary">Daftar Member</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-card">
+                <i class="fas fa-book"></i>
+                <h3 id="total-books">0</h3>
+                <p>Total Buku</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <h3 id="total-members">0</h3>
+                <p>Member Aktif</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-book-open"></i>
+                <h3 id="total-borrowings">0</h3>
+                <p>Buku Dipinjam</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-check-circle"></i>
+                <h3 id="available-books">0</h3>
+                <p>Buku Tersedia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2 class="section-title">Kategori Buku</h2>
+            <div class="category-grid" id="category-list">
+                <!-- Categories will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books" class="books">
+        <div class="container">
+            <h2 class="section-title">Koleksi Buku Terbaru</h2>
+            
+            <!-- Search and Filter -->
+            <div class="search-section">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-input" placeholder="Cari judul atau penulis...">
+                </div>
+                <select id="category-filter" class="filter-select">
+                    <option value="">Semua Kategori</option>
+                </select>
+            </div>
+
+            <!-- Books Grid -->
+            <div class="books-grid" id="books-list">
+                <!-- Books will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang KEVBOOK</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Perpustakaan Digital Terpercaya</h3>
+                    <p>
+                        KEVBOOK adalah perpustakaan digital modern yang menyediakan akses mudah 
+                        ke berbagai koleksi buku berkualitas. Kami berkomitmen untuk meningkatkan 
+                        minat baca masyarakat Indonesia melalui teknologi.
+                    </p>
+                    <h4>Fitur Unggulan:</h4>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Koleksi buku lengkap dan terupdate</li>
+                        <li><i class="fas fa-check"></i> Sistem peminjaman online yang mudah</li>
+                        <li><i class="fas fa-check"></i> Member area untuk tracking peminjaman</li>
+                        <li><i class="fas fa-check"></i> Notifikasi jatuh tempo otomatis</li>
+                        <li><i class="fas fa-check"></i> Interface yang user-friendly</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800" alt="Library">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-book-reader"></i> KEVBOOK</h3>
+                    <p>Perpustakaan Digital untuk Indonesia Lebih Baik</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#books">Koleksi Buku</a></li>
+                        <li><a href="member.html">Member</a></li>
+                        <li><a href="borrowing.html">Peminjaman</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-envelope"></i> info@kevbook.com</p>
+                    <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KEVBOOK. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Book Detail Modal -->
+    <div id="book-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body">
+                <!-- Book details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

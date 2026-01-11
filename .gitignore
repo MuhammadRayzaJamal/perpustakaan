@@ -1,0 +1,36 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+!frontend-java/json-20230227.jar
+!backend/target/perpustakaan-1.0.0.jar
+
+# Maven
+backend/target/
+!backend/target/perpustakaan-1.0.0.jar
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# H2 Database
+*.mv.db
+*.trace.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*~
